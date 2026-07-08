@@ -1,16 +1,23 @@
-## Hi there 👋
+## Hi there!I'm a Jinior QA Engineer 👋
 
-<!--
-**EdgeCaseExplorer/EdgeCaseExplorer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+- 🎯 Studying software testing (QA) and aiming for my first role in quality assurance.
+- 📚 Constantly learning and exploring testing methodologies and automation.
+- ⚡ Detail-oriented and love finding hidden bugs.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills & Tools
+
+### Manual Testing (Manual QA)
+- Test design (Test design techniques)
+- Creating test cases and checklists
+- Bug reporting
+- API testing (Postman)
+
+---
+
+## 📫 How to contact me:
+- **Telegram:** [@infernaluv](https://t.me)
+- **LinkedIn:** [www.linkedin.com/in/maria-novikova-3b0444359](https://linkedin.com)
+- **Email:** brandalmaria@gmail.com
