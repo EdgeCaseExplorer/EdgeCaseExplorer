@@ -17,6 +17,9 @@
 
 ---
 
+## Test projects
+- [Webshop testing](https://github.com/EdgeCaseExplorer/Web-test) exploratory and functional web testing
+
 ## 📫 How to contact me:
 - **Telegram:** [@infernaluv](https://t.me)
 - **LinkedIn:** [www.linkedin.com/in/maria-novikova-3b0444359](https://linkedin.com)
